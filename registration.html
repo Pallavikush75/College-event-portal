@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register – Aurora Fest 2027</title>
+  <meta name="description" content="Register for Aurora Fest 2027 events and receive your unique registration ID.">
+  <meta name="theme-color" content="#0b1030">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="brand" href="index.html" aria-label="Aurora Fest 2027 – home">
+      <img src="assets/icons/logo.svg" alt="" width="40" height="40">
+      <span class="brand-text">Aurora<span>Fest</span> <small>2027</small></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <ul id="nav-menu" class="nav-menu">
+        <li><a data-page="index.html" href="index.html">Home</a></li><li><a data-page="events.html" href="events.html">Events</a></li><li><a data-page="gallery.html" href="gallery.html">Gallery</a></li><li><a data-page="contact.html" href="contact.html">Contact</a></li>
+        <li class="nav-cta"><a class="btn btn-primary btn-sm" data-page="registration.html" href="registration.html">Register Now</a></li>
+      </ul>
+    </nav>
+    <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero">
+  <div class="container">
+    <p class="kicker">Join the fest</p>
+    <h1>Event Registration</h1>
+    <p class="lead">Fill in your details to secure your spot. You will get a unique registration ID instantly.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container reg-layout">
+    <div class="card form-card">
+      <div class="demo-note" role="note">
+        <strong>Demo notice:</strong> this is a frontend-only project. Your registration is saved in <em>this browser's localStorage</em> and is <u>not</u> sent to any real college server.
+      </div>
+      <form id="registration-form" novalidate>
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="fullName">Full Name <span class="req">*</span></label>
+            <input id="fullName" name="fullName" type="text" data-rule="fullName" autocomplete="name" placeholder="e.g. Priya Sharma">
+            <p class="error-msg" role="alert"></p>
+          </div>
+          <div class="form-group">
+            <label for="email">College Email <span class="req">*</span></label>
+            <input id="email" name="email" type="email" data-rule="email" autocomplete="email" placeholder="name@college.edu.in">
+            <p class="error-msg" role="alert"></p>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number <span class="req">*</span></label>
+            <input id="phone" name="phone" type="tel" data-rule="phone" autocomplete="tel" inputmode="numeric" placeholder="10-digit mobile number">
+            <p class="error-msg" role="alert"></p>
+          </div>
+          <div class="form-group">
+            <label for="college">College Name <span class="req">*</span></label>
+            <input id="college" name="college" type="text" data-rule="college" autocomplete="organization" placeholder="Your college name">
+            <p class="error-msg" role="alert"></p>
+          </div>
+          <div class="form-group">
+            <label for="studentId">Student ID / Enrollment No. <span class="req">*</span></label>
+            <input id="studentId" name="studentId" type="text" data-rule="studentId" placeholder="e.g. 24CSE1234">
+            <p class="error-msg" role="alert"></p>
+          </div>
+          <div class="form-group">
+            <label for="branch">Branch / Department <span class="req">*</span></label>
+            <select id="branch" name="branch" data-rule="branch">
+              <option value="">Select branch</option>
+              <option>Computer Science &amp; Engineering</option><option>Information Technology</option>
+              <option>Electronics &amp; Communication</option><option>Electrical Engineering</option>
+              <option>Mechanical Engineering</option><option>Civil Engineering</option>
+              <option>Management (BBA/MBA)</option><option>Science (B.Sc/M.Sc)</option>
+              <option>Arts &amp; Humanities</option><option>Other</option>
+            </select>
+            <p class="error-msg" role="alert"></p>
+          </div>
+          <div class="form-group">
+            <label for="year">Year of Study <span class="req">*</span></label>
+            <select id="year" name="year" data-rule="year">
+              <option value="">Select year</option><option>1st Year</option><option>2nd Year</option><option>3rd Year</option><option>4th Year</option><option>Postgraduate</option>
+            </select>
+            <p class="error-msg" role="alert"></p>
+          </div>
+          <div class="form-group">
+            <label for="event">Select Event <span class="req">*</span></label>
+            <select id="event" name="event" data-rule="event"><option value="">Choose an event</option></select>
+            <p class="error-msg" role="alert"></p>
+          </div>
+        </div>
+
+        <div id="fee-note" class="fee-note" hidden></div>
+
+        <fieldset class="form-group radio-group">
+          <legend>Gender <span class="optional">(optional)</span></legend>
+          <label><input type="radio" name="gender" value="Female"> Female</label>
+          <label><input type="radio" name="gender" value="Male"> Male</label>
+          <label><input type="radio" name="gender" value="Other"> Other</label>
+          <label><input type="radio" name="gender" value="Prefer not to say"> Prefer not to say</label>
+        </fieldset>
+
+        <div class="form-group">
+          <label for="message">Additional Message <span class="optional">(optional)</span></label>
+          <textarea id="message" name="message" rows="4" data-rule="message" placeholder="Team members, special requirements, questions…"></textarea>
+          <div class="field-foot"><p class="error-msg" role="alert"></p><span id="message-counter" class="counter">0 / 300</span></div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg btn-block">Complete Registration</button>
+      </form>
+    </div>
+
+    <aside class="side-stack">
+      <div class="card">
+        <h3>Your registrations <span class="count-pill" id="registration-count">0</span></h3>
+        <p class="muted small">Stored only in this browser.</p>
+        <div id="my-registrations" class="reg-list"></div>
+        <button id="clear-registrations" type="button" class="btn btn-ghost btn-sm btn-block">Clear all demo data</button>
+      </div>
+      <div class="card info-card">
+        <h3>Before you register</h3>
+        <ul class="check-list compact">
+          <li>Carry your college ID on the day.</li>
+          <li>One email can register once per event.</li>
+          <li>Pay the fee at the help desk (demo).</li>
+          <li>Use a valid 10-digit Indian mobile number.</li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<div id="confirm-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="confirm-title" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-dialog small">
+    <button class="modal-close" type="button" aria-label="Close confirmation">✕</button>
+    <div class="confirm-body">
+      <div class="success-check" aria-hidden="true">✓</div>
+      <h2 id="confirm-title">You're registered!</h2>
+      <p class="muted">Keep your registration ID safe.</p>
+      <div class="confirm-details"></div>
+      <p class="demo-note small">Demo only – saved in your browser's localStorage, not on a real server.</p>
+      <div class="modal-actions">
+        <button id="print-confirmation" type="button" class="btn btn-ghost">Print</button>
+        <button type="button" class="btn btn-primary" data-close>Done</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="index.html"><img src="assets/icons/logo.svg" alt="" width="40" height="40"><span class="brand-text">Aurora<span>Fest</span> <small>2027</small></span></a>
+      <p>The annual inter-college festival of technology, culture and sport. Celebrate talent. Create memories.</p>
+      <div class="social-row"><a class="social-link " href="#" aria-label="Instagram (sample link)" title="Instagram – sample link"><img src="assets/icons/instagram.svg" alt="" width="20" height="20"></a><a class="social-link " href="#" aria-label="Facebook (sample link)" title="Facebook – sample link"><img src="assets/icons/facebook.svg" alt="" width="20" height="20"></a><a class="social-link " href="#" aria-label="X (Twitter) (sample link)" title="X (Twitter) – sample link"><img src="assets/icons/twitter.svg" alt="" width="20" height="20"></a><a class="social-link " href="#" aria-label="YouTube (sample link)" title="YouTube – sample link"><img src="assets/icons/youtube.svg" alt="" width="20" height="20"></a><a class="social-link " href="#" aria-label="LinkedIn (sample link)" title="LinkedIn – sample link"><img src="assets/icons/linkedin.svg" alt="" width="20" height="20"></a></div>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li><li><a href="events.html">All Events</a></li>
+        <li><a href="registration.html">Register</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Event Categories</h4>
+      <ul class="footer-links">
+        <li><a href="events.html?category=Technical">Technical</a></li><li><a href="events.html?category=Cultural">Cultural</a></li>
+        <li><a href="events.html?category=Literary">Literary</a></li><li><a href="events.html?category=Creative">Creative</a></li><li><a href="events.html?category=Sports">Sports</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Get in touch</h4>
+      <ul class="footer-links plain">
+        <li>✉ fest@college.example <em>(sample)</em></li>
+        <li>☎ +91 00000 00000 <em>(sample)</em></li>
+        <li>📍 Sample Institute of Technology, Sample City</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© <span class="js-year">2027</span> Aurora Fest. A frontend demo project – all names, contacts and data are samples.</p>
+  </div>
+</footer>
+<button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top">↑</button>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/registration.js"></script>
+</body>
+</html>

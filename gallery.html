@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery – Aurora Fest 2027</title>
+  <meta name="description" content="Photo gallery of Aurora Fest cultural, technical and sports moments.">
+  <meta name="theme-color" content="#0b1030">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="brand" href="index.html" aria-label="Aurora Fest 2027 – home">
+      <img src="assets/icons/logo.svg" alt="" width="40" height="40">
+      <span class="brand-text">Aurora<span>Fest</span> <small>2027</small></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <ul id="nav-menu" class="nav-menu">
+        <li><a data-page="index.html" href="index.html">Home</a></li><li><a data-page="events.html" href="events.html">Events</a></li><li><a data-page="gallery.html" href="gallery.html">Gallery</a></li><li><a data-page="contact.html" href="contact.html">Contact</a></li>
+        <li class="nav-cta"><a class="btn btn-primary btn-sm" data-page="registration.html" href="registration.html">Register Now</a></li>
+      </ul>
+    </nav>
+    <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero">
+  <div class="container">
+    <p class="kicker">Moments & memories</p>
+    <h1>Festival Gallery</h1>
+    <p class="lead">A look at cultural nights, technical battles, sports finals and celebrations. Click any photo to enlarge.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div id="gallery-chips" class="chips center-chips" role="group" aria-label="Filter gallery"></div>
+    <div id="gallery-grid" class="gallery-grid"></div>
+    <p class="center muted small mt">Gallery artwork is original illustration created for this demo project.</p>
+  </div>
+</section>
+
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+  <button class="lightbox-close" type="button" aria-label="Close image viewer">✕</button>
+  <button class="lightbox-prev" type="button" aria-label="Previous image">‹</button>
+  <div class="lightbox-stage">
+    <img class="lightbox-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
+    <p class="lightbox-caption"></p>
+    <p class="lightbox-count"></p>
+  </div>
+  <button class="lightbox-next" type="button" aria-label="Next image">›</button>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="index.html"><img src="assets/icons/logo.svg" alt="" width="40" height="40"><span class="brand-text">Aurora<span>Fest</span> <small>2027</small></span></a>
+      <p>The annual inter-college festival of technology, culture and sport. Celebrate talent. Create memories.</p>
+      <div class="social-row"><a class="social-link " href="#" aria-label="Instagram (sample link)" title="Instagram – sample link"><img src="assets/icons/instagram.svg" alt="" width="20" height="20"></a><a class="social-link " href="#" aria-label="Facebook (sample link)" title="Facebook – sample link"><img src="assets/icons/facebook.svg" alt="" width="20" height="20"></a><a class="social-link " href="#" aria-label="X (Twitter) (sample link)" title="X (Twitter) – sample link"><img src="assets/icons/twitter.svg" alt="" width="20" height="20"></a><a class="social-link " href="#" aria-label="YouTube (sample link)" title="YouTube – sample link"><img src="assets/icons/youtube.svg" alt="" width="20" height="20"></a><a class="social-link " href="#" aria-label="LinkedIn (sample link)" title="LinkedIn – sample link"><img src="assets/icons/linkedin.svg" alt="" width="20" height="20"></a></div>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li><li><a href="events.html">All Events</a></li>
+        <li><a href="registration.html">Register</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Event Categories</h4>
+      <ul class="footer-links">
+        <li><a href="events.html?category=Technical">Technical</a></li><li><a href="events.html?category=Cultural">Cultural</a></li>
+        <li><a href="events.html?category=Literary">Literary</a></li><li><a href="events.html?category=Creative">Creative</a></li><li><a href="events.html?category=Sports">Sports</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Get in touch</h4>
+      <ul class="footer-links plain">
+        <li>✉ fest@college.example <em>(sample)</em></li>
+        <li>☎ +91 00000 00000 <em>(sample)</em></li>
+        <li>📍 Sample Institute of Technology, Sample City</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© <span class="js-year">2027</span> Aurora Fest. A frontend demo project – all names, contacts and data are samples.</p>
+  </div>
+</footer>
+<button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top">↑</button>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/gallery.js"></script>
+</body>
+</html>
